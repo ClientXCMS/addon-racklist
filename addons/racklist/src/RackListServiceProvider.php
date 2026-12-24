@@ -25,6 +25,11 @@ class RackListServiceProvider extends BaseAddonServiceProvider
 
     protected string $uuid = 'racklist';
 
+    protected function adminPermission(): string
+    {
+        return self::PERMISSION;
+    }
+
     public function register(): void
     {
         $this->app->singleton(RackListSettings::class);
